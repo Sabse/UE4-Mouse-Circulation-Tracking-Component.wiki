@@ -13,3 +13,7 @@ To offer a wonderful experience to your players I recommend you to setup this fe
 1. If there are other functions bound to your mouse movement, e.g. First-Person-Camera-Control you should lock them while this is active.
 2. You should implement one more interaction before this component is active. Just like we did with our screwing mechanic: The Player first needs to interact with the screw by pressing "E". After that the characters Look- and Movement-Control gets locked and then the RotationComponent is active. 
 3. Provide hints to your players since this is no common game mechanic. You need to teach first.
+
+## Known Issues
+We ran into a big bug while developing "Fix This Please". Like any other game we also use Widgets with Buttons. To use Buttons you need to change the Input Mode Behaviour within the PlayerController. Like: Game and UI only, UI only etc.  
+This component only works with Input Mode Game only, else the Engine kind of strangely captures the mouse to a position on the screen and no more new coordinates can be tracked.
