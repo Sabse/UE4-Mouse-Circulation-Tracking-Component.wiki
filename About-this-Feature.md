@@ -12,3 +12,4 @@ In our game "Fix This Please" (will be released on itch.io in August 2017) for e
 To offer a wonderful experience to your players I recommend you to setup this feature in combination with other functions.
 1. If there are other functions bound to your mouse movement, e.g. First-Person-Camera-Control you should lock them while this is active.
 2. You should implement one more interaction before this component is active. Just like we did with our screwing mechanic: The Player first needs to interact with the screw by pressing "E". After that the characters Look- and Movement-Control gets locked and then the RotationComponent is active. 
+3. Provide hints to your players since this is no common game mechanic. You need to teach first.
