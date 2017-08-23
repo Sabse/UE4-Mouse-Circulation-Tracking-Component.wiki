@@ -16,4 +16,4 @@ To offer a wonderful experience to your players I recommend you to setup this fe
 
 ## Known Issues
 We ran into a big bug while developing "Fix This Please". Like any other game we also use Widgets with Buttons. To use Buttons you need to change the Input Mode Behaviour within the PlayerController. Like: Game and UI only, UI only etc.  
-This component only works with Input Mode Game only, else the Engine kind of strangely captures the mouse to a position on the screen and no more new coordinates can be tracked.
+This component only works with Input Mode Game only, else the Engine kind of strangely captures the mouse cursor to a position on the screen and no more new coordinates can be tracked.
