@@ -1,4 +1,3 @@
-# About
 This repository shall offer a feature to Unreal Engine 4.17 (and higher) developers to add some physical challenge to their games.
 
 ## What it does
